@@ -1,0 +1,13 @@
+# INIT
+
+
+DNS (serwery nazw)
+
+Z WHOIS:
+
+A-DNS.PL
+B-DNS.PL
+D-DNS.PL
+F-DNS.PL
+H-DNS.PL
+J-DNS.PL
